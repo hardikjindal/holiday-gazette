@@ -26,7 +26,7 @@ No official 2027 list could be read for these on 29 December 2026.
 - **IN-DH:** Labour Day, 1 May, is only for industrial establishments and public sector undertakings.
 - **IN-GA:** Mahashivratri (6 March) and Milad-un-Nabi (15 August) are "special holidays" on which offices normally stay open.
 - **IN-JH:** the source does not list a bank account closing day.
-- **IN-JK:** province, district and tehsil holidays. The separate Negotiable Instruments Act list still needs to be read, so all rows are `government` for now.
+- **IN-JK:** province, district and tehsil holidays. Also the bank closing day, 1 April: it is only in Government Order No. 2216-JK(GAD) of 2026, which has no direct link yet.
 - **IN-KA:** 3 September, 18 October and 13 December are holidays only in Kodagu district.
 - **IN-KL:** the 23 March Holi holiday is only for state offices in New Delhi.
 - **IN-ML:** 22 June (Rev. Thomas Jones Day) covers only some districts.
@@ -43,6 +43,7 @@ No official 2027 list could be read for these on 29 December 2026.
 - **IN-MZ, 20 February (State Day):** the order prints Tuesday, but the date is a Saturday. Marked `tentative`.
 - **IN-GJ, 14 April:** the bank list misprints this as "2026, Tuesday". The general list gives 14 April 2027, Wednesday, and is used as the source.
 - **IN-JH:** the source is a calendar compiled by the government's NIC office, not the order itself.
+- **IN-JK:** the `public` type comes from Government Order No. 2216-JK(GAD) of 21 December 2026, the Negotiable Instruments Act list. It opens only from the order list on the [department's home page](https://jkgad.nic.in/), so rows link to the official calendar, which gives the same dates.
 - **IN-KA:** the source is the signed DPAR notification (No. DPAR 12 HHL 2026), as copied on a government college site. No copy on the department's own site was found.
 - **IN-KL:** the source is the official government diary, not the gazette order.
 - **Local names** are missing for most regions.
