@@ -9,9 +9,8 @@ No official 2027 list could be read for these on 29 December 2026.
 | IN-AP Andhra Pradesh | Only the [state power company's order](https://apgenco.gov.in/asset/docs/file1/fileupload_261204_ea9bf866d98db73eb0909fa9c1cc1b11.pdf), based on G.O. Rt. No. 2231 of 30 November 2026. The state order itself is needed. |
 | IN-CG Chhattisgarh | Reported as gazetted on 27 October 2026. No official copy found. |
 | IN-CH Chandigarh | Nothing for 2027 yet. The 2026 list came out on 30 December 2025. |
-| IN-KA Karnataka | Reported as DPAR 12 HHL 2026, 21 November 2026. No official copy found. |
-| IN-LA Ladakh | Nothing found. |
-| IN-MP Madhya Pradesh | Nothing found. The state diary site did not respond. |
+| IN-LA Ladakh | Nothing for 2027 yet on the [order list](https://ladakh.gov.in/gad/). |
+| IN-MP Madhya Pradesh | Reported as issued. No official copy found. The [state diary site](https://diary.mp.gov.in/Home/GovermentHoliday) still shows 2026. |
 | IN-NL Nagaland | Reported as issued on 15 October 2026. No official copy found. |
 | IN-PB Punjab | Reported as issued on 15 October 2026. No official copy found. |
 | IN-SK Sikkim | Reported as 107/Home/2026, 15 October 2026. No official copy found. |
@@ -28,6 +27,7 @@ No official 2027 list could be read for these on 29 December 2026.
 - **IN-GA:** Mahashivratri (6 March) and Milad-un-Nabi (15 August) are "special holidays" on which offices normally stay open.
 - **IN-JH:** the source does not list a bank account closing day.
 - **IN-JK:** province, district and tehsil holidays. The separate Negotiable Instruments Act list still needs to be read, so all rows are `government` for now.
+- **IN-KA:** 3 September, 18 October and 13 December are holidays only in Kodagu district.
 - **IN-KL:** the 23 March Holi holiday is only for state offices in New Delhi.
 - **IN-ML:** 22 June (Rev. Thomas Jones Day) covers only some districts.
 - **IN-PY:** only dates shared by all four areas are in the file. The rest are:
@@ -43,5 +43,6 @@ No official 2027 list could be read for these on 29 December 2026.
 - **IN-MZ, 20 February (State Day):** the order prints Tuesday, but the date is a Saturday. Marked `tentative`.
 - **IN-GJ, 14 April:** the bank list misprints this as "2026, Tuesday". The general list gives 14 April 2027, Wednesday, and is used as the source.
 - **IN-JH:** the source is a calendar compiled by the government's NIC office, not the order itself.
+- **IN-KA:** the source is the signed DPAR notification (No. DPAR 12 HHL 2026), as copied on a government college site. No copy on the department's own site was found.
 - **IN-KL:** the source is the official government diary, not the gazette order.
 - **Local names** are missing for most regions.
