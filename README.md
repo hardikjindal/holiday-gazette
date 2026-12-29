@@ -2,7 +2,7 @@
 
 Holidays for Indian states and union territories in 2027, with a link to an official source for every date.
 
-- **23 of 36** regions so far. The rest, and every other known hole, are in [GAPS.md](GAPS.md).
+- **24 of 36** regions so far. The rest, and every other known hole, are in [GAPS.md](GAPS.md).
 - Plain CSV files, one per region and year: `data/IN-TN/2027.csv`.
 - The same rows as one JSON array: `holidays.json`.
 
