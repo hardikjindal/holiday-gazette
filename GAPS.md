@@ -1,0 +1,47 @@
+# Known gaps
+
+## Regions with no 2027 data
+
+No official 2027 list could be read for these on 29 December 2026.
+
+| Region | What was found |
+|---|---|
+| IN-AP Andhra Pradesh | Only the [state power company's order](https://apgenco.gov.in/asset/docs/file1/fileupload_261204_ea9bf866d98db73eb0909fa9c1cc1b11.pdf), based on G.O. Rt. No. 2231 of 30 November 2026. The state order itself is needed. |
+| IN-CG Chhattisgarh | Reported as gazetted on 27 October 2026. No official copy found. |
+| IN-CH Chandigarh | Nothing for 2027 yet. The 2026 list came out on 30 December 2025. |
+| IN-KA Karnataka | Reported as DPAR 12 HHL 2026, 21 November 2026. No official copy found. |
+| IN-LA Ladakh | Nothing found. |
+| IN-MP Madhya Pradesh | Nothing found. The state diary site did not respond. |
+| IN-NL Nagaland | Reported as issued on 15 October 2026. No official copy found. |
+| IN-PB Punjab | Reported as issued on 15 October 2026. No official copy found. |
+| IN-SK Sikkim | Reported as 107/Home/2026, 15 October 2026. No official copy found. |
+| IN-TR Tripura | Reported as issued on 1 December 2026. No official copy found. |
+| IN-TS Telangana | Only an unofficial upload of the order found. |
+| IN-UK Uttarakhand | Reported as issued on 2 December 2026. No official copy found. |
+| IN-UP Uttar Pradesh | Reported as 705/तीन-2026-39(2)/2016, 17 November 2026. No official copy found. |
+
+## Holidays left out
+
+- **IN-AR:** the bank list is issued separately. Local holidays are chosen by districts.
+- **IN-AS:** half day on 15 October (Lakshmi Puja).
+- **IN-DH:** Labour Day, 1 May, is only for industrial establishments and public sector undertakings.
+- **IN-GA:** Mahashivratri (6 March) and Milad-un-Nabi (15 August) are "special holidays" on which offices normally stay open.
+- **IN-JH:** the source does not list a bank account closing day.
+- **IN-JK:** province, district and tehsil holidays. The separate Negotiable Instruments Act list still needs to be read, so all rows are `government` for now.
+- **IN-KL:** the 23 March Holi holiday is only for state offices in New Delhi.
+- **IN-ML:** 22 June (Rev. Thomas Jones Day) covers only some districts.
+- **IN-PY:** only dates shared by all four areas are in the file. The rest are:
+  - Puducherry and Karaikal: 15 and 16 January, 10 March, 4 September, 8 and 28 October.
+  - Mahe: 9 March, 15 April, 11 September, 9, 15 and 28 October.
+  - Yanam: 15 January, 10 March, 7 April, 4 September, 8 and 29 October.
+- **IN-RJ:** the bank list is issued separately by the Finance Department.
+- **IN-WB:** Karam Puja has no date yet ("To be notified later on"). Bir Chilarai (20 February) and Bhanu Bhakt (13 July) cover only some districts.
+- **Optional holidays** are included only for IN-HP, IN-KL and IN-WB.
+
+## Needs checking
+
+- **IN-MZ, 20 February (State Day):** the order prints Tuesday, but the date is a Saturday. Marked `tentative`.
+- **IN-GJ, 14 April:** the bank list misprints this as "2026, Tuesday". The general list gives 14 April 2027, Wednesday, and is used as the source.
+- **IN-JH:** the source is a calendar compiled by the government's NIC office, not the order itself.
+- **IN-KL:** the source is the official government diary, not the gazette order.
+- **Local names** are missing for most regions.

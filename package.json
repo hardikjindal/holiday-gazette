@@ -1,0 +1,10 @@
+{
+  "name": "holiday-gazette",
+  "version": "0.1.0",
+  "description": "Indian state and union territory holidays for 2027, with an official source for every date",
+  "main": "holidays.json",
+  "files": ["data", "regions.csv", "GAPS.md"],
+  "keywords": ["holidays", "india", "public-holidays", "bank-holidays", "states", "dataset"],
+  "repository": {"type": "git", "url": "git+https://github.com/hardikjindal/holiday-gazette.git"},
+  "license": "CC0-1.0"
+}
