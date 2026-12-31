@@ -40,7 +40,7 @@ No official 2027 list could be read for these by 30 December 2026.
 
 ## Needs checking
 
-- **IN-MZ, 20 February (State Day):** the order prints Tuesday, but the date is a Saturday. Marked `tentative`.
+- **IN-MZ:** the `public` type comes from the [bank holidays order](<https://gad.mizoram.gov.in/uploads/qms/6f17afc8f5d56fc80aeee4d42ec652c2/om-on-bank-holidays-for-the-year-2027.pdf>) of 16 October 2026, under the Negotiable Instruments Act. Rows on both lists link to the general order, except State Day, 20 February: the general order misprints its weekday as Tuesday, and the bank order prints Saturday.
 - **IN-GJ, 14 April:** the bank list misprints this as "2026, Tuesday". The general list gives 14 April 2027, Wednesday, and is used as the source.
 - **IN-JH:** the source is a calendar compiled by the government's NIC office, not the order itself.
 - **IN-JK:** the `public` type comes from Government Order No. 2216-JK(GAD) of 21 December 2026, the Negotiable Instruments Act list. It opens only from the order list on the [department's home page](https://jkgad.nic.in/), so rows link to the official calendar, which gives the same dates.
