@@ -15,7 +15,7 @@ No official 2027 list could be read for these by 30 December 2026.
 | IN-SK Sikkim | Reported as 107/Home/2026, 15 October 2026. No official copy found. |
 | IN-TR Tripura | Reported as issued on 1 December 2026. No official copy found. |
 | IN-TS Telangana | Only an unofficial upload of the order found. |
-| IN-UK Uttarakhand | Reported as issued on 2 December 2026. No official copy found. |
+| IN-UK Uttarakhand | Reported as 1672/xxxi(15)G/26-74(सा0)/2016, 2 December 2026. No official copy found: the [state order portal](https://go.uk.gov.in/hi/Public/docuu/412) shows nothing after 2023 for this department. |
 | IN-UP Uttar Pradesh | Reported as 705/तीन-2026-39(2)/2016, 17 November 2026. No official copy found. |
 
 ## Holidays left out
