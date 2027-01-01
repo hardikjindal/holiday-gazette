@@ -18,7 +18,7 @@ No official 2027 list could be read for these by 30 December 2026.
 
 ## Holidays left out
 
-- **IN-AP:** the 31 optional holidays (Annexure II of G.O. Rt. No. 2231), from which an employee may take five.
+- **IN-AP:** the 32 optional holidays (Annexure II of G.O. Rt. No. 2231), from which an employee may take five.
 - **IN-AR:** the bank list is issued separately. Local holidays are chosen by districts.
 - **IN-AS:** half day on 15 October (Lakshmi Puja).
 - **IN-DH:** Labour Day, 1 May, is only for industrial establishments and public sector undertakings.
@@ -40,6 +40,7 @@ No official 2027 list could be read for these by 30 December 2026.
 
 ## Needs checking
 
+- **IN-AN:** news reports give 20 January 2027 as the polling day for panchayat and municipal elections. No order declaring a holiday was found by 1 January 2027.
 - **IN-MZ:** the `public` type comes from the [bank holidays order](<https://gad.mizoram.gov.in/uploads/qms/6f17afc8f5d56fc80aeee4d42ec652c2/om-on-bank-holidays-for-the-year-2027.pdf>) of 16 October 2026, under the Negotiable Instruments Act. Rows on both lists link to the general order, except State Day, 20 February: the general order misprints its weekday as Tuesday, and the bank order prints Saturday.
 - **IN-GJ, 14 April:** the bank list misprints this as "2026, Tuesday". The general list gives 14 April 2027, Wednesday, and is used as the source.
 - **IN-JH:** the source is a calendar compiled by the government's NIC office, not the order itself.
