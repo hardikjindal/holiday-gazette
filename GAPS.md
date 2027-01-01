@@ -11,7 +11,6 @@ No official 2027 list could be read for these by 30 December 2026.
 | IN-CH Chandigarh | Reported as issued in late December 2026. No official copy found: the [gazette site](https://egazette.chd.gov.in/) was under maintenance on 30 December 2026. |
 | IN-LA Ladakh | Nothing for 2027 yet on the [order list](https://ladakh.gov.in/gad/). |
 | IN-MP Madhya Pradesh | Reported as issued. No official copy found. The [state diary site](https://diary.mp.gov.in/Home/GovermentHoliday) still shows 2026. |
-| IN-NL Nagaland | Reported as issued on 15 October 2026. No official copy found. |
 | IN-SK Sikkim | Reported as 107/Home/2026, 15 October 2026. No official copy found. |
 | IN-TR Tripura | Reported as issued on 1 December 2026. No official copy found. |
 | IN-TS Telangana | Only an unofficial upload of the order found. |
@@ -29,6 +28,7 @@ No official 2027 list could be read for these by 30 December 2026.
 - **IN-KA:** 3 September, 18 October and 13 December are holidays only in Kodagu district.
 - **IN-KL:** the 23 March Holi holiday is only for state offices in New Delhi.
 - **IN-ML:** 22 June (Rev. Thomas Jones Day) covers only some districts.
+- **IN-NL:** the 58 restricted holidays (Annexure II), from which an employee may take three days.
 - **IN-PB:** offices open late, at 11 am, on 17 August (Raksha Bandhan).
 - **IN-PY:** only dates shared by all four areas are in the file. The rest are:
   - Puducherry and Karaikal: 15 and 16 January, 10 March, 4 September, 8 and 28 October.
