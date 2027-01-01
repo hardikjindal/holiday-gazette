@@ -6,7 +6,6 @@ No official 2027 list could be read for these by 30 December 2026.
 
 | Region | What was found |
 |---|---|
-| IN-AP Andhra Pradesh | Only the [state power company's order](https://apgenco.gov.in/asset/docs/file1/fileupload_261204_ea9bf866d98db73eb0909fa9c1cc1b11.pdf), based on G.O. Rt. No. 2231 of 30 November 2026. The state order itself is needed. |
 | IN-CG Chhattisgarh | Reported as gazetted on 27 October 2026. No official copy found. |
 | IN-CH Chandigarh | Reported as issued in late December 2026. No official copy found: the [gazette site](https://egazette.chd.gov.in/) was under maintenance on 30 December 2026. |
 | IN-LA Ladakh | Nothing for 2027 yet on the [order list](https://ladakh.gov.in/gad/). |
@@ -19,6 +18,7 @@ No official 2027 list could be read for these by 30 December 2026.
 
 ## Holidays left out
 
+- **IN-AP:** the 31 optional holidays (Annexure II of G.O. Rt. No. 2231), from which an employee may take five.
 - **IN-AR:** the bank list is issued separately. Local holidays are chosen by districts.
 - **IN-AS:** half day on 15 October (Lakshmi Puja).
 - **IN-DH:** Labour Day, 1 May, is only for industrial establishments and public sector undertakings.
