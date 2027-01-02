@@ -12,7 +12,7 @@ No official 2027 list could be read for these by 30 December 2026.
 | IN-MP Madhya Pradesh | Reported as issued. No official copy found. The [state diary site](https://diary.mp.gov.in/Home/GovermentHoliday) still shows 2026. |
 | IN-SK Sikkim | Reported as 107/Home/2026, 15 October 2026. No official copy found. |
 | IN-TR Tripura | Reported as issued on 1 December 2026. No official copy found. |
-| IN-TS Telangana | Only an unofficial upload of the order found. |
+| IN-TS Telangana | G.O. Rt. No. 1743, 28 November 2026. No official copy of the order found. [Osmania University's notice](https://www.osmania.ac.in/News2026/OU_Holidays_2027.pdf) retypes its list, but the printed weekday does not match the date for Holi (23 March), 10th Moharam (16 June), Sri Krishna Astami (26 August), Vijaya Dasami (9 October) and the day after it (10 October), so it was not used. |
 | IN-UK Uttarakhand | Reported as 1672/xxxi(15)G/26-74(सा0)/2016, 2 December 2026. No official copy found: the [state order portal](https://go.uk.gov.in/hi/Public/docuu/412) shows nothing after 2023 for this department. |
 | IN-UP Uttar Pradesh | Reported as 705/तीन-2026-39(2)/2016, 17 November 2026. No official copy found. |
 
@@ -40,7 +40,7 @@ No official 2027 list could be read for these by 30 December 2026.
 
 ## Needs checking
 
-- **IN-AN:** news reports give 20 January 2027 as the polling day for panchayat and municipal elections. No order declaring a holiday was found by 1 January 2027.
+- **IN-AN:** news reports give 20 January 2027 as the polling day for panchayat and municipal elections. No order declaring a holiday was found by 2 January 2027.
 - **IN-MZ:** the `public` type comes from the [bank holidays order](<https://gad.mizoram.gov.in/uploads/qms/6f17afc8f5d56fc80aeee4d42ec652c2/om-on-bank-holidays-for-the-year-2027.pdf>) of 16 October 2026, under the Negotiable Instruments Act. Rows on both lists link to the general order, except State Day, 20 February: the general order misprints its weekday as Tuesday, and the bank order prints Saturday.
 - **IN-GJ, 14 April:** the bank list misprints this as "2026, Tuesday". The general list gives 14 April 2027, Wednesday, and is used as the source.
 - **IN-JH:** the source is a calendar compiled by the government's NIC office, not the order itself.
